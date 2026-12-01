@@ -5,6 +5,17 @@ body { margin: 0; background: var(--surface); color: var(--content-body-primary)
 a { color: var(--content-standalone-link); }
 a.wp-button, a.wp-link { text-decoration: none; }
 .hero a.wp-link, .wp-accordion__panel a.wp-link { text-decoration: underline; text-underline-offset: 0.2em; }
+
+/* Hover states. bundle.css paints the button hover overlay above the label and gives
+   links a flush background box; these keep the overlay behind the label, use the
+   secondary CTA hover token, and swap the link box for an underline. */
+.wp-button::after { z-index: -1; }
+.wp-button--secondary:hover::after { background: var(--cta-secondary-fill-hover); }
+.wp-link:hover, .wp-link:active { background: transparent; }
+a.wp-link:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+.hero a.wp-link:hover, .wp-accordion__panel a.wp-link:hover { text-decoration-thickness: 2px; }
+.wp-accordion__trigger { cursor: pointer; }
+.wp-accordion__trigger:hover { color: var(--content-standalone-link); }
 .muted { color: var(--content-body-secondary); }
 .heading { color: var(--content-heading); margin: 0; }
 .eyebrow { color: var(--content-eyebrow); margin: 0; }
@@ -33,6 +44,7 @@ p, h1, h2, h3, ul, ol, dl { margin: 0; }
 .choices { display: flex; flex-direction: column; gap: var(--spacing-gap-sm); border: 0; padding: 0; margin: 0; }
 .choice { display: flex; align-items: center; gap: var(--spacing-gap-md); padding: var(--spacing-padding-md); border: 1px solid var(--selector-border); border-radius: var(--radius-control-md); background: var(--selector-fill); color: var(--selector-content); cursor: pointer; }
 .choice:hover { border-color: var(--selector-border-hover); background: var(--selector-fill-hover); }
+.choice:hover .wp-radio:not(:checked) { background-color: var(--selector-indicator-hover); }
 .choice:has(input:checked) { border-color: var(--selector-border-selected); background: var(--selector-fill-selected); color: var(--selector-content-selected); }
 .choice:has(input:focus-visible) { border-color: var(--selector-border-focused); }
 .choice__text { display: flex; flex-direction: column; gap: var(--spacing-gap-xs); }
