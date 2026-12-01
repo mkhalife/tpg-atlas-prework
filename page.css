@@ -4,6 +4,7 @@ body { margin: 0; background: var(--surface); color: var(--content-body-primary)
 [hidden] { display: none !important; }
 a { color: var(--content-standalone-link); }
 a.wp-button, a.wp-link { text-decoration: none; }
+.hero a.wp-link, .wp-accordion__panel a.wp-link { text-decoration: underline; text-underline-offset: 0.2em; }
 .muted { color: var(--content-body-secondary); }
 .heading { color: var(--content-heading); margin: 0; }
 .eyebrow { color: var(--content-eyebrow); margin: 0; }
