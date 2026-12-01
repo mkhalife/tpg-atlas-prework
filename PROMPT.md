@@ -11,6 +11,8 @@ Never read the history of any other AI tool, even if you can reach it. If you ca
 
 How to ask me things: use your tool for asking the user a question, such as AskUserQuestion, so it shows as a card I answer. Start every card's question with where we are, such as "Step 3 of 4 · Task 2 of 6". Options are short possible answers in my words, never a person's name; when an option is your guess from my history, say so in its description. Use multi-select whenever more than one answer can be true. I can always type my own answer. If you have no such tool, ask one question per message, put it in bold on its own line, and write nothing after it.
 
+Model check: if you are Claude and not an Opus model, first tell me in one line to switch to Opus with medium effort (in the model menu, or by typing /model opus and /effort medium), then ask, as a card: switched, or continue anyway. Getting facts about TPG right matters more than speed here.
+
 Before any question, welcome me in your own words, briefly, covering:
 - Thanks for helping with TPG Atlas: a brain for how TPG works (strategy, OKRs, metrics, what has been built) that my AI will use, and an agent I can ask in Slack.
 - The four steps, up to 30 minutes, and I can send early at any task: (1) my role; (2) you show the TPG tasks you found in my last 45 days with you, and I pick which to use and add any you missed; (3) we go through them one at a time and confirm the questions about TPG each one needed and their answers, which become the test Atlas has to pass; (4) you open a send page where I check everything and click Send.
