@@ -9,6 +9,8 @@ a.wp-button, a.wp-link { text-decoration: none; }
 /* Hover states. bundle.css paints the button hover overlay above the label and gives
    links a flush background box; these keep the overlay behind the label, use the
    secondary CTA hover token, and swap the link box for an underline. */
+/* Waypoint sizes buttons assuming a border-box reset; without it padding stacks on the height (74px, not 48px). */
+.wp-button { box-sizing: border-box; }
 .wp-button::after { z-index: -1; }
 .wp-button--secondary:hover::after { background: var(--cta-secondary-fill-hover); }
 .wp-link:hover, .wp-link:active { background: transparent; }
