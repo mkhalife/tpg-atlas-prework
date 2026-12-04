@@ -94,3 +94,18 @@ textarea:focus { outline: none; border-color: var(--input-border-focused); }
 .quote { color: var(--content-body-primary); }
 
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+/* Atlas diagram in the hero: sources in, the brain, where you ask it; the pre-work tests it. */
+.brain { margin: 0; display: flex; flex-direction: column; align-items: center; gap: var(--spacing-gap-sm); padding: var(--spacing-padding-lg); border: 1px solid var(--border-secondary); border-radius: var(--radius-surface-lg); text-align: center; }
+.brain__label { margin: 0; color: var(--content-body-secondary); }
+.brain__chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--spacing-gap-xs); }
+.brain__chips li { padding: var(--spacing-padding-xs) var(--spacing-padding-sm); border: 1px solid var(--border-secondary); border-radius: var(--radius-full); }
+.brain__arrow { color: var(--content-body-secondary); }
+.brain__core { width: 100%; box-sizing: border-box; padding: var(--spacing-padding-md); border-radius: var(--radius-surface-md); background: var(--surface); color: var(--content-heading); }
+.brain__core p { margin: 0; }
+.brain__core .wp-type-body-sm { color: var(--content-body-secondary); }
+.brain__test { margin: var(--spacing-gap-sm) 0 0; display: flex; gap: var(--spacing-gap-xs); align-items: flex-start; text-align: left; }
+.brain__chips--grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
+.brain__chips li { display: inline-flex; align-items: center; justify-content: center; gap: var(--spacing-gap-xs); }
+.brain__logo { width: 1em; height: 1em; flex: none; }
+.brain__arrow--up { transform: rotate(180deg); }
